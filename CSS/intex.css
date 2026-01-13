@@ -1,0 +1,58 @@
+div{
+    height: 200px;
+    width: 500px;
+    background-color: cornsilk;
+
+   /* border-width: 5px;
+    border-style: solid;
+    border-color: blueviolet;  
+    */
+
+    border: 5px solid rgb(88, 15, 223);
+    border-left-color: rgb(236, 17, 17) ;
+    border-left-style: dashed ;
+    border-top: 5px dashed rgba(0, 128, 0, 0.878);
+    border-radius: 20px;
+    border-top-right-radius: 50px;
+   /* padding-top: 50px;
+    padding-bottom: 2px;
+    padding-left: 20px;
+    padding-right: 20px;
+    */
+    padding: 50px 20px 5px 20px;
+    margin-bottom:25px;
+    margin-left: 20px;
+    margin-top: 10px;
+
+}
+
+
+
+  h1{
+
+       /*
+        border-width: 2px;
+        border-style: dashed;
+        border-color: rgb(77, 216, 12);
+         */
+
+         border : 2px dashed rgb(12, 229, 12);
+         border-left-color: blue ;
+         border-left-style: dashed ;
+         margin: 0;
+
+    }
+
+
+
+ button{
+    border: 2px solid rgb(146, 139, 139);
+    border-radius: 20px;
+    color: aliceblue;
+    background-color: rgb(48, 46, 46);
+ }  
+
+
+
+
+

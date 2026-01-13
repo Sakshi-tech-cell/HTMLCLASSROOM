@@ -1,0 +1,136 @@
+*{
+    font-family: "Courier New";
+   
+}
+
+h1,h3{
+    color: #b92b27;
+}
+     /*---------- id selector---------------- */
+#login{
+    background-color: aqua;
+}
+#signup{
+    background-color: bisque;
+    color: blue;
+}
+
+   /*-------------class selector-------------*/
+
+.upvote{
+    background-color: aquamarine;
+    color: #b92b27;
+}   
+
+
+/*------------------Descendant selector---------------*/
+
+.post a{
+    color: rgb(228, 18, 228);
+    background-color: antiquewhite;
+}
+
+nav ul li a{
+    color: rgb(108, 217, 13);
+}
+nav ul li {
+    color: rgb(251, 15, 251);
+}
+
+/*-----------------Adjacent Sibling Combinator------------------*/
+p+h3{
+    text-decoration: teal underline;
+    
+}
+
+.upvote + button{
+    color: rgb(234, 231, 226);
+    background-color: rgb(107, 56, 154);
+}
+
+/*-----------------child combinator-------------------*/
+
+div>input{
+background-color: rgb(211, 225, 9);
+color: rgb(10, 20, 20);
+
+}
+
+/*-------------------Attribute selector-----------------*/
+
+input[type="text"]{
+    color: rgb(23, 12, 8);
+}
+
+input[type="password"]{
+    color: rgb(126, 95, 160);
+}
+
+/*-------------------------practice que--------------------*/
+
+#myId p{
+    color: green;
+}
+
+/*--------------------Pseudo class---------------------*/
+
+button:hover{
+    background-color: black;
+    color: #fcf4f3;
+}
+h3:hover{
+    text-decoration: overline;
+}
+
+/*----------------------------------*/
+
+button:active{
+    background-color: rgb(193, 188, 23);
+}
+
+p:active{
+    font-weight: bold;
+    color: rgb(45, 210, 30);     
+}
+/*-----------------------------------*/
+
+input[type="radio"]:checked + label{
+    color: brown;
+    font-weight: bold;
+}
+
+
+/*----------------------------------*/
+
+div:nth-of-type(2n){
+    background-color: blanchedalmond;
+} 
+
+
+/*------------------------------------Pseudo element-------------------------------------*/
+
+h1::first-letter{
+    color: rgb(11, 63, 249);
+}
+
+/*-------------------------------*/
+
+p::first-line{
+    color: rgba(172, 8, 126, 0.434);
+}
+
+/*---------------------------------*/
+
+p::selection{
+    background-color: rgb(234, 227, 27);
+}
+
+
+
+
+
+
+
+
+
+

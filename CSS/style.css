@@ -1,0 +1,61 @@
+ h2{
+            color: rgb(120,0,120);
+            background-color: rgb(205, 233, 255);
+        } 
+    
+ p{
+    color: blue;
+    background-color: rgb(151, 237, 237);
+ } 
+ 
+ button{
+    color: rgb(255, 0, 0);
+    background-color: rgb(166, 211, 246);
+ }
+
+ h2{
+    color: orange;
+ }
+p{
+    color: white;
+    background-color: black;
+    text-align: justify;
+    line-height: 1.5;
+    font-size: 20px;
+    
+}
+button{
+    color: white;
+    background-color: blue;
+}
+h3{
+    text-align: center;
+    /*border: solid;*/
+    width: 50; 
+    color: brown;  
+    font-weight: 800;    
+    text-decoration: wavy rgb(0, 17, 255) underline;
+  /*  text-decoration-color: rgb(124, 59, 253);*/
+  letter-spacing: 8px;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+
+
+}
+a{
+    text-decoration: none;
+    color: rgb(8, 175, 103);
+}
+
+h1{
+    text-align: center;
+    color: #ffa511;
+    font-family: League spartan;
+    font-size: 55px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    text-decoration: teal double underline;
+    text-transform: uppercase;
+}
+ 

@@ -1,0 +1,31 @@
+div{
+    background-color: aqua;
+}
+
+
+
+form{
+    background-color: inherit;
+}
+
+
+
+input{
+    background-color: inherit;
+}
+
+
+
+
+button{
+    background-color: chocolate;
+}
+
+
+
+button:hover{
+    background-color: chartreuse;
+}
+
+
+

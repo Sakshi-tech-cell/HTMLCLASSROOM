@@ -1,0 +1,90 @@
+.box{
+    height: 300px;
+    width: 300px;
+    background-color: pink;
+    text-align: center;
+  /*  animation-name: widthAnimate;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: alternate ;
+    */
+ 
+   /* animation: widthAnimate 5s ease-in 0s infinite alternate ;*/
+     animation: colAnimate 2s ease-in 0s infinite alternate ;
+
+}
+
+ /*@keyframes widthAnimate{
+    from{
+        width: 10px;
+        background-color: brown;
+
+    }
+    to{
+        width: 400px;
+        background-color: cornflowerblue;
+        border-radius: 50%;
+        font-size: 35px;
+    }
+ }  
+    */
+
+@keyframes colAnimate{
+    0%{
+         width: 10px;
+        background-color: palevioletred ;
+    }
+    50%{
+        background-color: blueviolet;
+    }
+    80%{
+        background-color: aquamarine;
+    }
+    100%{
+         width: 400px;
+        background-color: chocolate;
+         border-radius: 50%;
+        font-size: 35px;
+
+    }
+}
+
+@keyframes fontAnimation{
+    from {font-size: 20px;}
+    to {
+        font-size: 40px;
+    }
+ }
+
+@keyframes colorAnimate{
+    from{
+        background-color: aquamarine;
+    }
+    to{
+        background-color: blue;
+    }
+}
+
+
+
+.loader {
+border: 16px solid #f3f3f3;
+border-top: 16px solid goldenrod;
+border-radius: 50%;
+width: 120px;
+height: 120px;
+animation: spin 2s linear infinite;
+}
+@keyframes spin {
+0% {
+/* Set rotation to 0 degrees */
+transform: rotate(0deg);
+
+}
+100% {
+/* Set rotation to 360 degrees */
+transform: rotate(360deg);
+}
+}

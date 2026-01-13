@@ -1,0 +1,89 @@
+div{
+height: 200px;
+width: 200px;
+background-color: blueviolet;
+border: 2px solid black;
+margin: 5px;
+display: inline-block;
+
+
+}
+
+
+#third{
+    display: none;
+}
+
+
+h1{
+    border: 2px solid black;
+    width: 33.33%;
+}
+
+#outer{
+    height: 400px;
+    width: 400px;
+    background-color: palevioletred;
+    display: block;
+
+
+}
+
+#inner{
+height: 100px;
+width: 100px;
+background-color: pink;
+display:block;
+margin-left: 35%;
+margin-top: 35%;
+}
+
+
+#out{
+    height: 400px;
+    width: 400px;
+    background-color: rgb(81, 14, 250);
+    display: block;
+    font-size: 20px;
+
+
+}
+
+
+#in{
+height: 100px;
+width: 100px;
+background-color: rgb(102, 224, 236);
+display:block;
+margin-left: 30%;
+margin-right: 30%;
+margin-top: 30%;
+font-size: 30px ;
+padding: 1em;
+}
+
+
+button{
+    font-size: 50px;
+    border-radius: 15px;
+    border: 2px solid green;
+    padding-left: 1em;
+    padding-right: 1em;
+
+}
+
+
+
+li{
+ 
+  display: inline;
+
+}
+
+
+
+
+
+
+
+

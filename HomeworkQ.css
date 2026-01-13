@@ -1,0 +1,62 @@
+
+   /*-----------------Part A (Selectors)------------------------------*/
+  
+#mainTopic{
+    color: blue;
+}
+
+
+
+*{
+    text-align: center;
+}
+
+
+
+h1,
+h3,
+h5{
+    font-style: Georgia;
+}
+
+
+.post{
+    color: white;
+    background-color: cornflowerblue;
+}
+
+
+
+div button{
+    color: azure;
+    background-color: purple;
+}
+
+
+/*--------------------------------------Part B(Pseduo class & elements--------------------------------*/
+
+button:hover{
+    color: blue;
+    background-color: yellow;
+}
+
+
+
+div:nth-of-type(2n+1){
+    color: yellow;
+}
+
+
+
+h1::first-letter{
+    color: red;
+}
+
+
+
+
+input[type="checkbox"]:checked + label{
+    color: green;
+    font-weight: bold;
+}
+
